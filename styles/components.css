@@ -745,7 +745,7 @@
 .form-card__title {
   margin-bottom: var(--space-5);
   font-size: var(--font-size-2xl);
-  font-weight: var(--font-weight-regular);
+  font-weight: var(--font-weight-semibold);
   line-height: var(--line-height-tight);
   color: var(--color-text-primary);
 }
@@ -835,7 +835,7 @@
 .field__input:focus {
   border-color: var(--color-field-border-filled);
   outline: none;
-  box-shadow: 0 0 0 2px rgba(31, 51, 72, 0.15);
+  box-shadow: 0 0 0 2px rgba(10, 97, 168, 0.18);
 }
 
 .field__input:focus-visible {
@@ -934,7 +934,7 @@
 
 .chip-input:focus-within {
   border-color: var(--color-field-border-filled);
-  box-shadow: 0 0 0 2px rgba(31, 51, 72, 0.15);
+  box-shadow: 0 0 0 2px rgba(10, 97, 168, 0.18);
 }
 
 .chip-input--filled {
@@ -1279,7 +1279,7 @@
 .page-title {
   margin-bottom: var(--space-5);
   font-size: var(--font-size-2xl);
-  font-weight: var(--font-weight-regular);
+  font-weight: var(--font-weight-semibold);
   line-height: var(--line-height-tight);
   letter-spacing: var(--letter-spacing-tight);
   color: var(--color-text-primary);
@@ -2229,7 +2229,7 @@
 
 .page-heading__title {
   font-size: var(--font-size-2xl);
-  font-weight: var(--font-weight-regular);
+  font-weight: var(--font-weight-semibold);
   color: var(--color-text-primary);
 }
 

@@ -6,9 +6,9 @@
 
 :root {
   /* ---- Brand ----------------------------------------------------------- */
-  --color-brand-gold: #ffc400;
-  --color-brand-gold-hover: #edb500;
-  --color-brand-gold-active: #d9a600;
+  --color-brand-gold: #ffb500;
+  --color-brand-gold-hover: #e6a300;
+  --color-brand-gold-active: #cc9200;
   --color-brand-brown: #351c15;
   --color-brand-shield: #ffb500;
 
@@ -25,24 +25,24 @@
   --color-primary-text: var(--color-primary-hover);
 
   /* ---- Neutrals / surfaces --------------------------------------------- */
-  --color-bg: #f4f4f4;
+  --color-bg: #f7f7f7;
   --color-surface: #ffffff;
   --color-surface-raised: #ffffff;
   --color-surface-sunken: #fafafa;
-  --color-surface-muted: #f0f0f0;
+  --color-surface-muted: #f3f3f3;
   --color-surface-muted-strong: #e3e3e3;
   --color-surface-hover: #f2f7fb;
   --color-surface-inverse: #5f5652;
 
   /* ---- Borders ---------------------------------------------------------- */
-  --color-border: #dcdcdc;
-  --color-border-strong: #bdbdbd;
-  --color-border-subtle: #ebebeb;
+  --color-border: #d6d6d6;
+  --color-border-strong: #b3b3b3;
+  --color-border-subtle: #e5e5e5;
 
   /* ---- Text ------------------------------------------------------------- */
-  --color-text-primary: #2b2b2b;
-  --color-text-secondary: #565656;
-  --color-text-muted: #6b6b6b;
+  --color-text-primary: #1f1f1f;
+  --color-text-secondary: #5f5f5f;
+  --color-text-muted: #767676;
   --color-text-inverse: #ffffff;
   --color-text-link: #0a61a8;
   --color-text-link-hover: #084b82;
@@ -61,13 +61,13 @@
 
   /* ---- Form fields ------------------------------------------------------ */
   --color-field-bg: #ffffff;
-  --color-field-bg-subtle: #eef2f6;
-  --color-field-border: #a9bccd;
-  --color-field-border-hover: #7d97ae;
-  --color-field-border-filled: #1f3348;
-  --color-field-label: #806500;
-  --color-field-placeholder: #6b7a89;
-  --color-field-text: #1f3348;
+  --color-field-bg-subtle: #f3f3f3;
+  --color-field-border: #d6d6d6;
+  --color-field-border-hover: #b3b3b3;
+  --color-field-border-filled: #9a9a9a;
+  --color-field-label: var(--color-text-secondary);
+  --color-field-placeholder: var(--color-text-muted);
+  --color-field-text: var(--color-text-primary);
 
   /* ---- Disabled --------------------------------------------------------- */
   --color-disabled-bg: #f0f0f0;
@@ -90,7 +90,7 @@
   --font-size-md: 0.875rem;    /* 14px — body                                */
   --font-size-lg: 1rem;        /* 16px — section title                       */
   --font-size-xl: 1.125rem;    /* 18px — page / product title                */
-  --font-size-2xl: 1.375rem;   /* 22px — page heading                        */
+  --font-size-2xl: 1.625rem;   /* 26px — page heading                        */
 
   --font-weight-regular: 400;
   --font-weight-medium: 500;
@@ -147,7 +147,7 @@
   --icon-button-size: 36px;
   --avatar-size: 38px;
 
-  --field-height: 42px;
+  --field-height: 40px;
   --field-padding-x: var(--space-3);
   --form-card-width: 700px;
 
